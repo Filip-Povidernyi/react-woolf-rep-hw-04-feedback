@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-hw2-rep-feedback/static/css/main.4ba229bb.css",
+    "main.js": "/react-hw2-rep-feedback/static/js/main.75bedce7.js",
+    "index.html": "/react-hw2-rep-feedback/index.html",
+    "main.4ba229bb.css.map": "/react-hw2-rep-feedback/static/css/main.4ba229bb.css.map",
+    "main.75bedce7.js.map": "/react-hw2-rep-feedback/static/js/main.75bedce7.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4ba229bb.css",
+    "static/js/main.75bedce7.js"
+  ]
+}
